@@ -1,0 +1,72 @@
+/* General container for the header */
+.headerContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: black;
+  background-color: #ffffff; /* Background color */
+  padding: 20px 0;
+  position: sticky;
+  top: 0;
+  left: 0; /* Correct positioning */
+  z-index: 1000; /* Stay on top while scrolling */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin: 0; /* Remove any unwanted gaps */
+}
+
+/* Navigation list styling */
+.navList {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+/* Navigation item styling */
+.navItem {
+  position: relative;
+}
+
+/* Navigation link styling */
+.navLink {
+  text-decoration: none;
+  color: black; /* Link color */
+  font-size: 1.2rem;
+  font-weight: 500;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+/* Hover effect for navigation links */
+.navLink:hover {
+  color: #61dafb; /* Highlight color */
+  transform: scale(1.1); /* Hover zoom effect */
+}
+
+/* Active state for navigation links */
+.navLink::after {
+  content: "";
+  display: block;
+  width: 0;
+  height: 3px;
+  background: #61dafb;
+  transition: width 0.3s ease;
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+}
+
+.navLink:hover::after {
+  width: 100%; /* Underline effect */
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .navList {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .headerContainer {
+    padding: 10px 0;
+  }
+}

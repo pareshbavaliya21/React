@@ -1,0 +1,84 @@
+/* Form Container */
+.creat-post {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  border-radius: 12px;
+  padding: 30px 40px;
+  margin: 20px auto;
+  max-width: 600px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Input Fields */
+.creat-post .form-control {
+  border-radius: 8px;
+  border: 2px solid #d1eaff;
+  margin-bottom: 15px;
+  padding: 10px 15px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.creat-post .form-control:focus {
+  border-color: #1e88e5;
+  box-shadow: 0 4px 10px rgba(30, 136, 229, 0.2);
+  outline: none;
+}
+
+/* Labels */
+.creat-post .form-label {
+  font-weight: bold;
+  color: #333333;
+  margin-bottom: 5px;
+}
+
+/* Textarea */
+.creat-post textarea {
+  resize: none;
+}
+
+/* Button */
+.creat-post .btn-primary {
+  background: linear-gradient(90deg, #1e88e5, #42a5f5);
+  border: none;
+  padding: 10px 20px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.creat-post .btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Placeholder Text */
+.creat-post ::placeholder {
+  color: #a0a0a0;
+  font-style: italic;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .creat-post {
+    padding: 20px;
+    max-width: 90%;
+  }
+  .creat-post .btn-primary {
+    width: 100%;
+  }
+}

@@ -1,0 +1,153 @@
+/* General Clock Container */
+.clockContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #4caf50, #81c784);
+  padding: 30px;
+  margin: 40px auto;
+  border-radius: 12px;
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+  max-width: 450px;
+  width: 100%;
+}
+
+.clockTitle {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Clock Design */
+.clock {
+  width: 300px;
+  height: 300px;
+  border: 8px solid #333;
+  border-radius: 50%;
+  position: relative;
+  background: #fff;
+  box-shadow: inset 0 8px 16px rgba(0, 0, 0, 0.3), 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Clock Center */
+.clockCenter {
+  width: 15px;
+  height: 15px;
+  background: red;
+  border-radius: 50%;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 5;
+}
+
+/* Clock Hands */
+.hourHand,
+.minuteHand,
+.secondHand {
+  position: absolute;
+  transform-origin: bottom center;
+  bottom: 50%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 6px;
+}
+
+.hourHand {
+  width: 6px;
+  height: 80px;
+  background: #333;
+  z-index: 3;
+}
+
+.minuteHand {
+  width: 4px;
+  height: 100px;
+  background: #666;
+  z-index: 2;
+}
+
+.secondHand {
+  width: 2px;
+  height: 120px;
+  background: red;
+  z-index: 1;
+  transition: transform 0.05s ease-in-out;
+}
+
+/* Clock Numbers */
+.clockNumbers {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+}
+
+.number {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+}
+
+.number span {
+  display: block;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #333;
+  transform-origin: center;
+}
+
+/* Responsive Design for Small Screens */
+@media (max-width: 500px) {
+  .clock {
+    width: 250px;
+    height: 250px;
+  }
+
+  .hourHand {
+    height: 70px;
+  }
+
+  .minuteHand {
+    height: 90px;
+  }
+
+  .secondHand {
+    height: 110px;
+  }
+
+  .clockTitle {
+    font-size: 1.6rem;
+  }
+}
+
+/* Animation and Smooth Transitions */
+.clock {
+  animation: fadeIn 2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}

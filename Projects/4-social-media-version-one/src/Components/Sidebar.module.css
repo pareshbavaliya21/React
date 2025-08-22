@@ -1,0 +1,94 @@
+/* Sidebar Container */
+.sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #2b2d42, #1e1e2f);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Sidebar Logo */
+.sidebar a {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Sidebar Navigation Links */
+.nav-item a {
+  font-size: 1rem;
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.nav-item a:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: scale(1.05);
+}
+
+/* Active Tab */
+.nav-item .active {
+  background: #ff6f61;
+  color: #fff;
+  font-weight: bold;
+}
+
+/* Dropdown User Section */
+.dropdown a {
+  font-size: 0.9rem;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  transition: color 0.3s ease;
+}
+
+.dropdown a:hover {
+  color: #ff6f61;
+}
+
+.dropdown img {
+  border: 2px solid #ff6f61;
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+  background: #1e1e2f;
+  border: none;
+}
+
+.dropdown-item {
+  color: #fff;
+  transition: background 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background: #ff6f61;
+  color: #fff;
+}
+
+/* Divider */
+hr {
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin: 15px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+  }
+}

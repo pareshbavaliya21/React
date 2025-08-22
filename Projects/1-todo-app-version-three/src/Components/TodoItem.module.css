@@ -1,0 +1,97 @@
+/* Common Container for consistency */
+.todoItem {
+  background: linear-gradient(135deg, #fff3e0, #ffe0b2);
+  border-radius: 8px;
+  padding: 10px 15px;
+  margin: 10px 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  width: 100%; /* Ensure it occupies full width of parent */
+  max-width: 600px; /* Match the same max-width as AddTodo */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.todoItem:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Row Styling */
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+}
+
+/* Task Name */
+.name {
+  flex: 2;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #37474f;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Task Date */
+.date {
+  flex: 1;
+  font-size: 0.9rem;
+  color: #78909c;
+  text-align: center;
+}
+
+/* Delete Button Styling */
+.deleteButton {
+  flex: 0.5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btnDelete {
+  background-color: #e53935;
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out, transform 0.2s ease-in-out;
+}
+
+.btnDelete:hover {
+  background-color: #c62828;
+  transform: scale(1.1);
+}
+
+/* Delete Icon Styling */
+.deleteIcon {
+  font-size: 1.2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .name,
+  .date,
+  .deleteButton {
+    text-align: center;
+    width: 100%;
+  }
+
+  .btnDelete {
+    width: 80%;
+  }
+}

@@ -1,0 +1,108 @@
+.tableContainer {
+  width: 90%; /* Adjusted for smaller screens */
+  max-width: 1200px; /* Set a maximum width for larger screens */
+  margin: 0 auto;
+  overflow-x: auto; /* Maintain horizontal scrolling for very small screens */
+}
+
+.pricingTable {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+.pricingTable th,
+.pricingTable td {
+  border: 2px solid #ddd;
+  font-size: 1rem;
+  padding: 12px;
+}
+
+.pricingTable th {
+  background-color: black;
+  color: white;
+  padding: 15px;
+  font-size: 1.2rem;
+}
+
+.pricingTable tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.pricingTable tr:hover {
+  background-color: #f1f1f1;
+}
+
+.checkmark {
+  color: orange;
+  font-size: 1.2rem;
+}
+
+.crossmark {
+  color: gray;
+  font-size: 1.2rem;
+}
+
+.signupButton {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.signupButton:hover {
+  background-color: #0056b3;
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  /* Medium screens */
+  .pricingTable th,
+  .pricingTable td {
+    font-size: 0.95rem; /* Slightly smaller font for medium screens */
+    padding: 10px;
+  }
+
+  .signupButton {
+    padding: 10px 16px;
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Small screens */
+  .pricingTable th,
+  .pricingTable td {
+    font-size: 0.85rem; /* Further reduce font size for smaller screens */
+    padding: 8px;
+  }
+
+  .signupButton {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  /* Extra-small screens */
+  .tableContainer {
+    width: 100%;
+  }
+
+  .pricingTable th,
+  .pricingTable td {
+    font-size: 0.75rem;
+    padding: 6px;
+  }
+
+  .signupButton {
+    padding: 6px 10px;
+    font-size: 0.75rem;
+  }
+}

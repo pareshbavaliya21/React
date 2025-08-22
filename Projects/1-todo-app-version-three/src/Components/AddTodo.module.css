@@ -1,0 +1,86 @@
+/* Container Styling */
+.todoContainer {
+  background: linear-gradient(135deg, #f9fafc, #e3f2fd);
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 600px;
+}
+
+/* Row Layout */
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Text Input Styling */
+.input {
+  flex: 1;
+  padding: 10px 15px;
+  border: 2px solid #90caf9;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease-in-out;
+}
+
+.input:focus {
+  border-color: #42a5f5;
+}
+
+/* Date Input Styling */
+.dateInput {
+  padding: 10px 15px;
+  border: 2px solid #90caf9;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s ease-in-out;
+}
+
+.dateInput:focus {
+  border-color: #42a5f5;
+}
+
+/* Button Styling */
+.addButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 10px 20px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out;
+}
+
+.addButton:hover {
+  background-color: #388e3c;
+}
+
+/* Add Icon Styling */
+.addIcon {
+  font-size: 1.5rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .input,
+  .dateInput,
+  .addButton {
+    width: 100%;
+  }
+}

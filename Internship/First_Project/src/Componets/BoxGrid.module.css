@@ -1,0 +1,51 @@
+.container {
+  display: flex;
+  flex-wrap: wrap; /* Allows boxes to wrap when space is insufficient */
+  gap: 16px; /* Adds space between the boxes */
+  justify-content: center; /* Centers the boxes horizontally */
+  padding: 16px;
+}
+
+.box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 150px; /* Fixed box width */
+  height: 200px; /* Fixed box height */
+  background-color: #f8f9fa; /* Light gray background */
+  border: 1px solid #ddd; /* Light border */
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden; /* Ensures content doesn't overflow the box */
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth transition for hover effects */
+}
+
+/* Hover effect for the box */
+.box:hover {
+  transform: translateY(-8px); /* Lift the box slightly */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* Add a deeper shadow */
+  border: 1px solid #61dafb; /* Change border color on hover */
+  background-color: #ffffff; /* Brighten the background */
+}
+
+.image {
+  width: 100px; /* Image width */
+  height: 100px; /* Image height */
+  object-fit: cover; /* Ensures the image fits within the box */
+  border-radius: 50%; /* Makes the image circular */
+  margin-bottom: 8px;
+}
+
+.name {
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+  transition: color 0.3s ease; /* Smooth transition for text color */
+}
+
+/* Hover effect for the name */
+.box:hover .name {
+  color: #61dafb; /* Change text color on hover */
+}

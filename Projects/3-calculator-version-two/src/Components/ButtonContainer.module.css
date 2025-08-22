@@ -1,0 +1,41 @@
+/* Button Container */
+.buttoncontainer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+  width: 100%;
+}
+
+/* Individual Button */
+.button {
+  background: linear-gradient(135deg, #6c757d, #495057);
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease-in-out;
+}
+
+/* Hover and Active State */
+.button:hover {
+  background: linear-gradient(135deg, #28a745, #218838);
+  transform: scale(1.05);
+}
+
+.button:active {
+  background: linear-gradient(135deg, #1c7430, #155724);
+  transform: scale(0.95);
+}
+
+/* Special Buttons */
+.button:nth-child(4n) {
+  background: linear-gradient(135deg, #ff6f61, #e63946);
+}
+.button:nth-child(4n):hover {
+  background: linear-gradient(135deg, #e63946, #d62839);
+}

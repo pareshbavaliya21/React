@@ -1,0 +1,28 @@
+.container{
+  height: 100vw;
+  width: 100vw;
+  /* background-color: black; */
+}
+.container1 {
+  /* position: absolute;  */
+  top: 50px;
+  left: 0; /* Start from the very left of the screen */
+  width: 100vw; /* Full viewport width */
+  height: 200px;
+  background-color: #1a1a2e;
+  overflow: hidden; /* Prevent scrollbars if any content overflows */
+}
+.container2{
+  /* height: 1000px;
+  background-color: aqua; */
+
+  position: absolute; /* Position relative to the container or div1 */
+  top: 185px; /* Halfway down the height of div1 */
+  left: 320px;
+  width: 980px;
+  height: 100vw;
+  background-color: white;
+  z-index: 1;
+  border: 1px solid black;
+  border-radius: 2%;
+}

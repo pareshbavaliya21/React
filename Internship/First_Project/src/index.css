@@ -1,0 +1,12 @@
+.main{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+   /* height: 100vw;
+  width: 100vw; */
+  /* overflow: hidden; */
+}
+  /* .maincontainer{
+  height: 100vw;
+  width: 100vw;
+}   */

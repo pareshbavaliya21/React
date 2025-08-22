@@ -1,0 +1,80 @@
+/* Container for the image card */
+.image-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fff;
+  padding: 1rem;
+  margin: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  max-width: 300px;
+  width: 80%;
+}
+
+/* Styling for the image */
+.card-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  object-fit: cover;
+}
+
+/* Footer section for like and timestamp */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+/* Like button styling */
+.like-button {
+  display: flex;
+  align-items: center;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  color: black;
+  transition: color 0.3s ease;
+}
+
+.like-button:hover {
+  color: #ff6f61;
+}
+
+.like-button .counter {
+  margin-left: 0.3rem;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+/* Timestamp styling */
+.time {
+  font-size: 0.9rem;
+  color: #6c757d;
+  text-align: right;
+  margin-left: auto;
+}
+
+/* Responsiveness for smaller screens */
+@media (max-width: 576px) {
+  .image-container {
+    max-width: 90%;
+    padding: 0.8rem;
+  }
+
+  .card-image {
+    border-radius: 6px;
+  }
+
+  .like-button {
+    font-size: 0.9rem;
+  }
+
+  .time {
+    font-size: 0.8rem;
+  }
+}

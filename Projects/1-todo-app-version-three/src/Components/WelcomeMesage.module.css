@@ -1,0 +1,66 @@
+/* Welcome Message Container */
+.welcome {
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-align: center;
+  margin: 20px auto;
+  padding: 15px 25px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #42a5f5, #1e88e5);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  letter-spacing: 1px;
+  animation: fadeIn 1.5s ease-in-out;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  max-width: 400px;
+
+}
+
+/* Hover Effect */
+.welcome:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* Text Gradient Effect */
+.welcome::after {
+  content: "✨";
+  margin-left: 8px;
+  animation: sparkle 1.5s infinite alternate;
+}
+
+/* Keyframe Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sparkle {
+  from {
+    opacity: 0.5;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .welcome {
+    font-size: 1.4rem;
+    padding: 12px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .welcome {
+    font-size: 1.2rem;
+    padding: 10px 15px;
+  }
+}

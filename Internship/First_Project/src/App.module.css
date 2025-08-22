@@ -1,0 +1,26 @@
+/* Main container to hold sidebar and content */
+.main {
+  display: flex;
+  flex-direction: row; /* Sidebar on the left */
+  height: 100vh; /* Full screen height */
+  width: 100%; /* Full screen width */
+  overflow: hidden; /* Prevent scrolling if content overflows */
+}
+
+/* Sidebar styling */
+.sidebar {
+  flex: 0 0 260px; /* Fixed width for the sidebar */
+  background-color: #1a1a2e; /* Dark background for sidebar */
+  height: 100%; /* Fill entire height */
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+  z-index: 1000;
+}
+
+/* Content area styling */
+.content {
+  flex: 1; /* Take up the remaining space */
+  display: flex;
+  flex-direction: column;
+  background-color: #f9f9f9; /* Light background for content */
+  overflow-y: none; /* Allow scrolling for content */
+}
